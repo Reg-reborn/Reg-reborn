@@ -6,7 +6,6 @@
 
 <a href="https://github.com/Reg-reborn"><img src="https://img.shields.io/badge/GITHUB-000000?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 <img src="https://img.shields.io/badge/DISCORD-000000?style=flat-square&logo=discord&logoColor=white" alt="Discord" />
-<img src="https://img.shields.io/badge/YUHIKO-000000?style=flat-square&logo=shield&logoColor=white" alt="Yuhiko" />
 
 </div>
 
@@ -14,13 +13,11 @@
 
 ### About me
 
-Hello there! I'm **Reg**, a developer who loves building powerful Discord bots and clean web dashboards. I'm currently building **Yuhiko** — an advanced all-in-one Discord bot with a premium web dashboard.
+Hello there! I'm **Reg**, a developer who loves building clean web dashboards and automation tools. I enjoy learning new technologies and problem solving, and I'm always working on something new.
 
-- Building **Yuhiko** — Security / AutoMod / Dashboard
-- Focused on anti-nuke, anti-raid and server protection systems
+- Focused on clean design and powerful automation
 - Dashboard-first design — advanced configuration handled through the web
-- Ask me about Discord bots, Python and automation
-
+- Ask me about Python, web development and automation
 ---
 
 ### Technologies
@@ -69,8 +66,8 @@ Hello there! I'm **Reg**, a developer who loves building powerful Discord bots a
 
 <div align="center">
 
-**YUHIKO SYSTEMS**
+**REG**
 
-*Security - AutoMod - Dashboard*
+*Build - Learn - Ship*
 
 </div>
