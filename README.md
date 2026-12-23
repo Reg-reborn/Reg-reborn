@@ -34,7 +34,7 @@ Fun fact: I love turning ideas into working products
 
 ### Technologies
 
-<img src="https://skillicons.dev/icons?i=py,js,vscode,github&theme=dark&perline=4" alt="Python, JavaScript, VS Code, GitHub" />
+<img src="https://skillicons.dev/icons?i=py,js,vscode,github&theme=light&perline=4" alt="Python, JavaScript, VS Code, GitHub" />
 
 </div>
 
@@ -47,10 +47,10 @@ Fun fact: I love turning ideas into working products
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=Reg-reborn&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&icon_color=ffffff&text_color=c9d1d9&ring_color=ffffff" alt="Reg's GitHub Stats" />
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=Reg-reborn&show_icons=true&hide_border=true&bg_color=ffffff&title_color=000000&icon_color=000000&text_color=333333&ring_color=000000" alt="Reg's GitHub Stats" />
 </td>
 <td width="50%" align="center" valign="top">
-<img width="100%" src="https://streak-stats.demolab.com?user=Reg-reborn&hide_border=true&background=0d1117&border=0d1117&stroke=ffffff&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=c9d1d9&dates=8b949e" alt="GitHub Streak" />
+<img width="100%" src="https://streak-stats.demolab.com?user=Reg-reborn&hide_border=true&background=ffffff&border=ffffff&stroke=000000&ring=000000&fire=000000&currStreakNum=000000&sideNums=000000&currStreakLabel=000000&sideLabels=333333&dates=666666" alt="GitHub Streak" />
 </td>
 </tr>
 </table>
@@ -63,6 +63,6 @@ Fun fact: I love turning ideas into working products
 
 ### Contribution Graph
 
-<img width="100%" src="./graph.png" alt="Reg's Contribution Graph" />
+<img width="100%" src="./graph-white.png" alt="Reg's Contribution Graph" />
 
 </div>
