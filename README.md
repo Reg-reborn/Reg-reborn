@@ -30,7 +30,7 @@ Hello there! I'm **Reg**, a developer who loves building clean web dashboards an
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,js,html,css,fastapi,postgres,redis,docker,git,github,vscode,linux&theme=dark&perline=6" alt="Technologies" />
+<img src="https://skillicons.dev/icons?i=py,js,vscode,github&theme=dark&perline=4" alt="Technologies" />
 
 </div>
 
