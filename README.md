@@ -17,14 +17,14 @@
 
 </div>
 
-<img align="right" width="220" src="./about.png" alt="Astronaut" />
+<img align="right" width="200" src="./about.png" alt="Astronaut" />
 
 Hello There! I'm **Reg**, a passionate developer from India. I enjoy learning new technologies and problem solving. Now I'm working on some little and fun projects to put in practice my knowledge about Python, JavaScript and dashboard design.
 
-&nbsp;&nbsp;🎓 Passionate developer from India<br/>
-&nbsp;&nbsp;📌 Currently building automation tools and clean web dashboards<br/>
-&nbsp;&nbsp;🌱 Learning new technologies every day<br/>
-&nbsp;&nbsp;⚡ Fun fact: I love turning ideas into working products
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🎓 Passionate developer from India<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;📌 Currently building automation tools and clean web dashboards<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🌱 Learning new technologies every day<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⚡ Fun fact: I love turning ideas into working products
 
 <br clear="right"/>
 
