@@ -52,8 +52,16 @@ Hello There! I'm **Reg**, a developer who loves building clean web dashboards an
 
 ### Statistics
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Reg-reborn&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&icon_color=ffffff&text_color=c9d1d9&ring_color=ffffff" alt="Reg's GitHub Stats" />
-<img height="180em" src="https://streak-stats.demolab.com?user=Reg-reborn&hide_border=true&background=0d1117&border=0d1117&stroke=ffffff&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=c9d1d9&dates=8b949e" alt="GitHub Streak" />
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=Reg-reborn&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&icon_color=ffffff&text_color=c9d1d9&ring_color=ffffff" alt="Reg's GitHub Stats" />
+</td>
+<td width="50%" align="center" valign="top">
+<img width="100%" src="https://streak-stats.demolab.com?user=Reg-reborn&hide_border=true&background=0d1117&border=0d1117&stroke=ffffff&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=c9d1d9&dates=8b949e" alt="GitHub Streak" />
+</td>
+</tr>
+</table>
 
 </div>
 
