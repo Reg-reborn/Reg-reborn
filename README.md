@@ -17,9 +17,7 @@
 
 </div>
 
-<table>
-<tr>
-<td width="68%" valign="top">
+<img align="right" width="220" src="./about.png" alt="Astronaut" />
 
 Hello There! I'm **Reg**, a passionate developer from India. I enjoy learning new technologies and problem solving. Now I'm working on some little and fun projects to put in practice my knowledge about Python, JavaScript and dashboard design.
 
@@ -28,14 +26,7 @@ Hello There! I'm **Reg**, a passionate developer from India. I enjoy learning ne
 &nbsp;&nbsp;🌱 Learning new technologies every day<br/>
 &nbsp;&nbsp;⚡ Fun fact: I love turning ideas into working products
 
-</td>
-<td width="32%" align="center" valign="middle">
-
-<img width="210" src="./about.png" alt="Astronaut" />
-
-</td>
-</tr>
-</table>
+<br clear="right"/>
 
 ---
 
