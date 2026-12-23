@@ -71,6 +71,6 @@ Hello There! I'm **Reg**, a developer who loves building clean web dashboards an
 
 ### Contribution Graph
 
-<img width="100%" src="https://ghchart.rshah.org/ffffff/Reg-reborn" alt="Reg's Contribution Graph" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Reg-reborn&bg_color=0d1117&color=ffffff&line=ffffff&point=ffffff&area=true&area_color=21262d&hide_border=true&custom_title=Reg%27s%20Contribution%20Graph" alt="Reg's Contribution Graph" />
 
 </div>
