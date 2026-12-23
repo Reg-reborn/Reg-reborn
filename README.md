@@ -17,7 +17,7 @@
 
 </div>
 
-<img align="right" width="200" src="./butterfly2.gif" alt="Butterfly" />
+<img align="right" width="200" src="./butterfly3.gif" alt="Butterfly" />
 
 <div align="center">
 
