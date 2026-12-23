@@ -23,15 +23,15 @@
 
 Hello There! I'm **Reg**, a passionate developer from India. I enjoy learning new technologies and problem solving. Now I'm working on some little and fun projects to put in practice my knowledge about Python, JavaScript and dashboard design.
 
-- 🔭 Currently building automation tools and clean web dashboards
-- 🌱 Learning new technologies every day
-- 💬 Ask me about Python, JavaScript and automation
-- ⚡ Fun fact: I love turning ideas into working products
+&nbsp;&nbsp;🎓 Passionate developer from India<br/>
+&nbsp;&nbsp;📌 Currently building automation tools and clean web dashboards<br/>
+&nbsp;&nbsp;🌱 Learning new technologies every day<br/>
+&nbsp;&nbsp;⚡ Fun fact: I love turning ideas into working products
 
 </td>
 <td width="32%" align="center" valign="middle">
 
-<img width="240" src="./about.png" alt="Astronaut" />
+<img width="210" src="./about.png" alt="Astronaut" />
 
 </td>
 </tr>
