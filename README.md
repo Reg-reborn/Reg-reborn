@@ -14,7 +14,7 @@
 
 </div>
 
----
+<div align="center"><img width="100%" src="./divider.svg" alt="" /></div>
 
 ### About me
 
@@ -24,7 +24,7 @@ Hello there! I'm **Reg**, a developer who loves building clean web dashboards an
 - Dashboard-first design — advanced configuration handled through the web
 - Ask me about Python, web development and automation
 
----
+<div align="center"><img width="100%" src="./divider.svg" alt="" /></div>
 
 ### Technologies
 
@@ -34,7 +34,7 @@ Hello there! I'm **Reg**, a developer who loves building clean web dashboards an
 
 </div>
 
----
+<div align="center"><img width="100%" src="./divider.svg" alt="" /></div>
 
 ### Statistics
 
@@ -49,17 +49,27 @@ Hello there! I'm **Reg**, a developer who loves building clean web dashboards an
 
 </div>
 
----
+<div align="center"><img width="100%" src="./divider.svg" alt="" /></div>
 
-### Contribution Graph
+### Trophies
 
 <div align="center">
 
-<img width="100%" src="https://ghchart.rshah.org/ffffff/Reg-reborn" alt="Reg's Contribution Graph" />
+<img src="https://github-profile-trophy.vercel.app/?username=Reg-reborn&theme=darkhub&no-frame=true&no-bg=true&row=1&column=6&margin-w=8" alt="GitHub trophies" />
 
 </div>
 
----
+<div align="center"><img width="100%" src="./divider.svg" alt="" /></div>
+
+### Contribution Snake
+
+<div align="center">
+
+<img width="100%" src="https://raw.githubusercontent.com/Reg-reborn/Reg-reborn/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" />
+
+</div>
+
+<div align="center"><img width="100%" src="./divider.svg" alt="" /></div>
 
 <div align="center">
 
