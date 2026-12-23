@@ -1,11 +1,16 @@
 <div align="center">
 
-<img width="100%" src="./banner.svg" alt="Welcome to Reg's GitHub" />
+<img width="100%" src="./banner.svg" alt="Reg - Welcome to my GitHub" />
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=FFFFFF&center=true&vCenter=true&width=560&lines=Hello+there%2C+I%27m+Reg;Building+clean+dashboards;Automation+%26+web+development;Build+-+Learn+-+Ship" alt="Typing SVG" />
 
 <br/>
 
 <a href="https://github.com/Reg-reborn"><img src="https://img.shields.io/badge/GITHUB-000000?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 <img src="https://img.shields.io/badge/DISCORD-000000?style=flat-square&logo=discord&logoColor=white" alt="Discord" />
+<img src="https://komarev.com/ghpvc/?username=Reg-reborn&style=flat-square&color=000000&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
 
@@ -18,22 +23,14 @@ Hello there! I'm **Reg**, a developer who loves building clean web dashboards an
 - Focused on clean design and powerful automation
 - Dashboard-first design — advanced configuration handled through the web
 - Ask me about Python, web development and automation
+
 ---
 
 ### Technologies
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/discord%2Epy-000000?style=flat-square&logo=discord&logoColor=white" alt="discord.py" />
-<img src="https://img.shields.io/badge/FastAPI-000000?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-<img src="https://img.shields.io/badge/PostgreSQL-000000?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Redis-000000?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
-<img src="https://img.shields.io/badge/Docker-000000?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
-<img src="https://img.shields.io/badge/HTML5-000000?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-000000?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-<img src="https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=white" alt="Git" />
+<img src="https://skillicons.dev/icons?i=py,js,html,css,fastapi,postgres,redis,docker,git,github,vscode,linux&theme=dark&perline=6" alt="Technologies" />
 
 </div>
 
@@ -65,6 +62,10 @@ Hello there! I'm **Reg**, a developer who loves building clean web dashboards an
 ---
 
 <div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Quote" />
+
+<br/><br/>
 
 **REG**
 
