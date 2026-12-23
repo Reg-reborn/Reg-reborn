@@ -42,10 +42,7 @@ Hello There! I'm **Reg**, a developer who loves building clean web dashboards an
 
 ### Technologies
 
-<img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
-<img src="https://img.shields.io/badge/VS_Code-000000?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-<img src="https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://skillicons.dev/icons?i=py,js,vscode,github&theme=dark&perline=4" alt="Python, JavaScript, VS Code, GitHub" />
 
 </div>
 
