@@ -61,7 +61,7 @@ Hello there! I'm **Reg**, a developer who loves building powerful Discord bots a
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Reg-reborn&hide_border=true&bg_color=0d1117&color=ffffff&line=ffffff&point=ffffff&area=true&area_color=30363d" alt="Reg's Contribution Graph" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Reg-reborn&theme=github-dark&hide_border=true&area=true" alt="Reg's Contribution Graph" />
 
 </div>
 
