@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="./banner-dark-glow2.png" alt="reg - editor or developer? yes." />
+<img width="100%" src="./banner-dark-glow.png" alt="reg - editor or developer? yes." />
 
 <br/>
 
