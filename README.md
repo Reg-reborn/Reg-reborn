@@ -21,9 +21,12 @@
 <tr>
 <td width="68%" valign="top">
 
-Hello There! I'm **Reg**, a passionate developer from India. I love exploring new technologies and problem solving. My fields of interest are building new web technologies and products, and also in areas related to automation and dashboard design.
+Hello There! I'm **Reg**, a passionate developer from India. I enjoy learning new technologies and problem solving. Now I'm working on some little and fun projects to put in practice my knowledge about Python, JavaScript and dashboard design.
 
-Whenever possible, I also apply my passion for developing products with Python and modern JavaScript, building clean dashboards and powerful automation tools.
+- 🔭 Currently building automation tools and clean web dashboards
+- 🌱 Learning new technologies every day
+- 💬 Ask me about Python, JavaScript and automation
+- ⚡ Fun fact: I love turning ideas into working products
 
 </td>
 <td width="32%" align="center" valign="middle">
