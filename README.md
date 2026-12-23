@@ -63,6 +63,6 @@ Fun fact: I love turning ideas into working products</b>
 
 ### Contribution Graph
 
-<img width="100%" src="./graph-white3.png" alt="Reg's Contribution Graph" />
+<img width="100%" src="./graph-white4.png" alt="Reg's Contribution Graph" />
 
 </div>
