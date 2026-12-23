@@ -50,7 +50,7 @@ Fun fact: I love turning ideas into working products</b>
 <img width="100%" src="./stats-white3.png" alt="Reg's GitHub Stats" />
 </td>
 <td width="50%" align="center" valign="top">
-<img width="100%" src="./streak-white3.png" alt="GitHub Streak" />
+<img width="100%" src="./streak-white4.png" alt="GitHub Streak" />
 </td>
 </tr>
 </table>
