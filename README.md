@@ -47,10 +47,10 @@ Fun fact: I love turning ideas into working products</b>
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
-<img width="100%" src="./stats-white.png" alt="Reg's GitHub Stats" />
+<img width="100%" src="./stats-white2.png" alt="Reg's GitHub Stats" />
 </td>
 <td width="50%" align="center" valign="top">
-<img width="100%" src="./streak-white.png" alt="GitHub Streak" />
+<img width="100%" src="./streak-white2.png" alt="GitHub Streak" />
 </td>
 </tr>
 </table>
@@ -63,6 +63,6 @@ Fun fact: I love turning ideas into working products</b>
 
 ### Contribution Graph
 
-<img width="100%" src="./graph-white4.png" alt="Reg's Contribution Graph" />
+<img width="100%" src="./graph-white5.png" alt="Reg's Contribution Graph" />
 
 </div>
