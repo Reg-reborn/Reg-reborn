@@ -4,8 +4,8 @@
 
 <br/>
 
-<a href="https://github.com/Reg-reborn"><img src="https://img.shields.io/badge/GITHUB-000000?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://discord.com/users/779981377043038209"><img src="https://img.shields.io/badge/DISCORD-000000?style=flat-square&logo=discord&logoColor=white" alt="Discord" /></a>
+<a href="https://github.com/Reg-reborn"><img src="https://img.shields.io/badge/GITHUB-ffffff?style=flat-square&logo=github&logoColor=black" alt="GitHub" /></a>
+<a href="https://discord.com/users/779981377043038209"><img src="https://img.shields.io/badge/DISCORD-ffffff?style=flat-square&logo=discord&logoColor=black" alt="Discord" /></a>
 
 </div>
 
