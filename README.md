@@ -17,12 +17,12 @@
 
 <h3>About me</h3>
 
-Hello There! I'm **Reg**, a passionate developer from India. I enjoy learning new technologies and problem solving. Now I'm working on some little and fun projects to put in practice my knowledge about Python, JavaScript and dashboard design.
+<b>Hello There! I'm Reg, a passionate developer from India. I enjoy learning new technologies and problem solving. Now I'm working on some little and fun projects to put in practice my knowledge about Python, JavaScript and dashboard design.
 
 Passionate developer from India<br/>
 Currently building automation tools and clean web dashboards<br/>
 Learning new technologies every day<br/>
-Fun fact: I love turning ideas into working products
+Fun fact: I love turning ideas into working products</b>
 
 </div>
 
