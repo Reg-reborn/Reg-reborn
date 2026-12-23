@@ -9,7 +9,7 @@
 <br/>
 
 <a href="https://github.com/Reg-reborn"><img src="https://img.shields.io/badge/GITHUB-000000?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-<img src="https://img.shields.io/badge/DISCORD-000000?style=flat-square&logo=discord&logoColor=white" alt="Discord" />
+<a href="https://discord.com/users/779981377043038209"><img src="https://img.shields.io/badge/DISCORD-000000?style=flat-square&logo=discord&logoColor=white" alt="Discord" /></a>
 <img src="https://komarev.com/ghpvc/?username=Reg-reborn&style=flat-square&color=000000&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
