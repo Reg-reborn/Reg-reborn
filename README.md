@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="./banner3.png" alt="reg - editor or developer? yes." />
+<img width="100%" src="./banner-dark.png" alt="reg - editor or developer? yes." />
 
 <br/>
 
@@ -34,7 +34,7 @@ Fun fact: I love turning ideas into working products</b>
 
 ### Technologies
 
-<img height="48" src="./tech-icons.png" alt="Python, JavaScript, VS Code, GitHub" />
+<img height="48" src="./tech-icons2.png" alt="Python, JavaScript, VS Code, GitHub" />
 
 </div>
 
