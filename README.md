@@ -34,7 +34,7 @@ Fun fact: I love turning ideas into working products</b>
 
 ### Technologies
 
-<img src="https://skillicons.dev/icons?i=py,js,vscode,github&theme=light&perline=4" alt="Python, JavaScript, VS Code, GitHub" />
+<img height="48" src="./tech-icons.png" alt="Python, JavaScript, VS Code, GitHub" />
 
 </div>
 
