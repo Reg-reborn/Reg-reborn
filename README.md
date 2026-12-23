@@ -17,6 +17,8 @@
 
 </div>
 
+<img align="right" width="200" src="./about.png" alt="Astronaut" />
+
 <div align="center">
 
 Hello There! I'm **Reg**, a passionate developer from India. I enjoy learning new technologies and problem solving. Now I'm working on some little and fun projects to put in practice my knowledge about Python, JavaScript and dashboard design.
@@ -26,9 +28,9 @@ Currently building automation tools and clean web dashboards<br/>
 Learning new technologies every day<br/>
 Fun fact: I love turning ideas into working products
 
-<img width="200" src="./about.png" alt="Astronaut" />
-
 </div>
+
+<br clear="right"/>
 
 ---
 
