@@ -11,7 +11,7 @@
 
 ---
 
-<h3 align="center">About me</h3>
+<div align="center"><h3>About me</h3></div>
 
 <img align="right" width="200" src="./butterfly3.gif" alt="Butterfly" />
 
