@@ -57,6 +57,16 @@ Hello there! I'm **Reg**, a developer who loves building powerful Discord bots a
 
 ---
 
+### Contribution Graph
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Reg-reborn&theme=github-dark&hide_border=true&area=true" alt="Reg's Contribution Graph" />
+
+</div>
+
+---
+
 <div align="center">
 
 **YUHIKO SYSTEMS**
