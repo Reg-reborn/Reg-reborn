@@ -11,11 +11,7 @@
 
 ---
 
-<div align="center">
-
-### About me
-
-</div>
+<h3 align="center">About me</h3>
 
 <img align="right" width="200" src="./butterfly3.gif" alt="Butterfly" />
 
